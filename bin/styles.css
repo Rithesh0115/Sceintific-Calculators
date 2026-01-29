@@ -1,0 +1,47 @@
+
+.root {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-background-color: #202020;
+}
+
+.text-field {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-font-size: 36px;
+    -fx-alignment: CENTER-RIGHT;
+    -fx-padding: 10px;
+}
+
+.button {
+    -fx-background-color: #3b3b3b;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-background-radius: 5px;
+}
+
+.button:hover {
+    -fx-background-color: #4a4a4a;
+}
+
+.button:pressed {
+    -fx-background-color: #282828;
+}
+
+.operator-button {
+    -fx-background-color: #FF9500;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.operator-button:hover {
+    -fx-background-color: #e08900;
+}
+
+.scientific-button {
+    -fx-background-color: #333333;
+}
+
+.equals-button {
+     -fx-background-color: #FF9500;
+      -fx-font-weight: bold;
+}

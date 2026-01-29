@@ -1,0 +1,11 @@
+[15:28:33.221] Creating app package: ScientificCalculator in C:\Users\rithe\OneDrive\Desktop\4VP23CS076_Projects\scientific calculator\output
+[15:28:40.816] Command [PID: -1]:
+    jlink --output output\ScientificCalculator\runtime --module-path C:\\Program Files\\BellSoft\\LibericaJDK-21-Full\\jmods --add-modules javafx.controls --strip-native-commands --strip-debug --no-man-pages --no-header-files
+[15:28:40.816] Output:
+    
+[15:28:40.819] Returned: 0
+
+[15:28:40.826] Using default package resource JavaApp.ico [icon] (add ScientificCalculator.ico to the resource-dir to customize).
+[15:28:40.856] Warning: Windows Defender may prevent jpackage from functioning. If there is an issue, it can be addressed by either disabling realtime monitoring, or adding an exclusion for the directory "C:\Users\rithe\AppData\Local\Temp\jdk.jpackage9320451955592095076".
+[15:28:41.106] Using default package resource WinLauncher.template [Template for creating executable properties file] (add ScientificCalculator.properties to the resource-dir to customize).
+[15:28:41.161] Succeeded in building Windows Application Image package
