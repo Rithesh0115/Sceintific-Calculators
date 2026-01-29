@@ -1,0 +1,17 @@
+# Build directories
+bin/
+dist/
+output/
+
+# Logs
+*.log
+package_log.txt
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
