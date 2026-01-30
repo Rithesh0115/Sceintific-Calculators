@@ -1,0 +1,137 @@
+:root {
+    --bg-color: #121212;
+    --calc-bg: #1e1e1e;
+    --text-color: #ffffff;
+    --btn-bg: #2d2d2d;
+    --btn-hover: #3d3d3d;
+    --accent-color: #bb86fc;
+    --operator-color: #03dac6;
+    --red-color: #cf6679;
+    --equals-bg: #bb86fc;
+    --equals-text: #000000;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-color);
+}
+
+.calculator-container {
+    background-color: var(--calc-bg);
+    width: 360px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display-container {
+    margin-bottom: 20px;
+    background-color: #000;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: right;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    font-size: 2.5rem;
+    text-align: right;
+    outline: none;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: var(--btn-bg);
+    color: var(--text-color);
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.scientific {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.operator {
+    color: var(--operator-color);
+    font-size: 1.3rem;
+}
+
+.red {
+    color: var(--red-color);
+}
+
+.number {
+    font-size: 1.25rem;
+    background-color: #383838;
+}
+
+.zero-btn {
+    grid-column: span 2;
+}
+
+.equals {
+    background-color: var(--equals-bg);
+    color: var(--equals-text);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.equals:hover {
+    background-color: #a370db;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .calculator-container {
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .display-container {
+        flex-grow: 1;
+        display: flex;
+        align-items: flex-end;
+    }
+
+    .buttons-grid {
+        flex-shrink: 0;
+    }
+}
